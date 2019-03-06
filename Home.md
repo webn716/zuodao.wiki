@@ -120,3 +120,58 @@
 感召
 
 社服
+
+```
+{
+	"title": "个人成就",
+	"uid": 33323131,
+	"objective": {
+		"1":[
+			{
+				"subject": "建团队",
+				"target": "40",
+				"unit": "人",
+				"weight": 40
+			},
+			{
+				"subject": "增加业绩",
+				"target": "40",
+				"unit": "万",
+				"weight": 40
+			}
+		],
+		"2":[
+			{
+				"subject": "夫妻关系",
+				"target": "40",
+				"unit": "人",
+				"weight": 40
+			},
+			{
+				"subject": "亲子关系",
+				"target": "40",
+				"unit": "人",
+				"weight": 40
+			}
+		],
+		"3":[
+			{
+				"subject": "减肥",
+				"target": "40",
+				"unit": "人",
+				"weight": 40
+			},
+			{
+				"subject": "看病",
+				"target": "40",
+				"unit": "人",
+				"weight": 40
+			}
+		]
+	},
+	inspire: 3,
+	social_services: 4,
+	"score": 35,
+	"ctime": "2019-03-01 11:33:13"
+}
+```
